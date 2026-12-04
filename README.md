@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Kaustav Ghosh</h1>
 
 <p align="center">
-  <strong>Forward Deployed Engineer | AI Team Lead @ Infosys Consulting</strong><br/>
+  <strong>Forward Deployed Engineer | AI Team Lead </strong><br/>
   Agentic RAG | Multi-Agent Systems | Enterprise AI Deployment | LLM Observability | AI Automation
 </p>
 
